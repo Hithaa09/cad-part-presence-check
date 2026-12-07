@@ -189,8 +189,8 @@ def sheet2():
 # ======================= sheet 3: constraints, inputs, validation
 def sheet3():
     fig, ax = page("Constraints, additional inputs and validation", "What one photograph cannot give, what has to be added for metric results, and how the design would be checked.", "3 of 3")
-    def panel(x, w, head, items, numbered=True, top=68.5, fs=8.8):
-        ax.add_patch(Rectangle((x, 30), w, top - 30, fill=False, ec="black", lw=1.0))
+    def panel(x, w, head, items, numbered=True, top=68.5, fs=8.8, bottom=30):
+        ax.add_patch(Rectangle((x, bottom), w, top - bottom, fill=False, ec="black", lw=1.0))
         ax.add_patch(Rectangle((x, top - 3.4), w, 3.4, fc="white", ec="black", lw=1.0))
         ax.text(x + 0.9, top - 1.7, head, fontsize=7.6, fontweight="bold", va="center")
         y = top - 6.0
@@ -225,6 +225,10 @@ def sheet3():
         ("", "Check repeatability on several photographs of the same unmoved assembly."),
         ("", "Report error against perturbation size, not a single accuracy figure."),
     ])
+    panel(6, 105, "D  Upgrade paths (design options, not built)", [
+        ("Full pose from the 3D CAD", "With the 3D CAD and camera calibration, estimate the 6-DoF pose of the assembly (PnP from 2D-3D correspondences, or render-and-compare against the photo) in place of the 2D translation in S2. Position and orientation then become metric and per part."),
+        ("Feature-based registration", "Register photos to each other (keypoints or edges) so that a reference photo need not be pixel-aligned with the test photo. The decision log describes this fallback; it is not implemented."),
+    ], top=27.2, bottom=12.4, fs=8.2)
     return fig
 
 if __name__ == "__main__":
