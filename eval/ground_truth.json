@@ -1,0 +1,50 @@
+{
+  "_note": "EVALUATION ONLY. Never imported by the classifier (D29). Derived from user statements and Phase 1 pixel diffs; R1 applies (the author has seen these edits). IDs are mask StencilValues.",
+  "main": {
+    "BG_00.png": {
+      "role": "tuning_source_intact",
+      "present": "all"
+    },
+    "BG_00_TestImage.png": {
+      "role": "held_out",
+      "absent": [
+        24,
+        10
+      ],
+      "present": "rest",
+      "note": "top-right head (24) and washer (10) painted flat grey"
+    },
+    "BG_00_TestImage2.png": {
+      "role": "held_out",
+      "absent": [],
+      "present": "all",
+      "orientation_changed": [
+        24,
+        10
+      ],
+      "note": "top-right bolt present but rotated (user-confirmed)"
+    },
+    "BG_00_TestImage3.png": {
+      "role": "held_out",
+      "absent_or_uncertain": [
+        25
+      ],
+      "ambiguous": [
+        7
+      ],
+      "present": "rest",
+      "note": "top-left head scribbled; part of the outline remains visible. Expected: ABSENT or UNCERTAIN accepted; PRESENT counts as a miss (user, 2026-12-07). Washer 7 ambiguous."
+    }
+  },
+  "testcase2": {
+    "BG_00.png": {
+      "role": "held_out",
+      "absent": [
+        30,
+        31
+      ],
+      "present": "rest",
+      "note": "top two plate bolts missing (empty holes)"
+    }
+  }
+}

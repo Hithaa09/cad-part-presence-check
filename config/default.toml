@@ -1,0 +1,105 @@
+# All thresholds are INITIAL values; they may be tuned on the synthetic set only (D26).
+# Every value that affects a result lives here (no magic numbers in code).
+
+[mask]
+open_kernel_px      = 3      # removes 1-px sliver artefacts (F2)
+min_area_px         = 300    # solid component must be at least this big
+min_thickness_px    = 8      # 2 * max distance-transform value (rejects thin lines)
+
+[roi]
+erode_frac          = 0.04   # ROI = part mask eroded by this fraction of diameter (min 2 px) (D16)
+annulus_frac        = 1.0    # surface annulus outer radius, fraction of diameter
+annulus_min_px      = 30
+annulus_max_px      = 150
+annulus_gap_px      = 4      # keep clear of part boundary and other parts
+surface_min_ratio   = 3.0    # neighbouring "surface" part must be >= this x larger than the part
+
+[align]
+model               = "translation"   # 'translation' (default, D30 revised) | 'scaled' (optional). Both are always reported.
+                                       # Chosen on a stability criterion fixed in advance (fitted scale moves ~+-0.3 % between
+                                       # near-identical images), NOT by looking at held-out results.
+
+[align_global]
+scale               = 0.5    # working scale for global alignment
+search_px           = 48     # +- search at full resolution
+blur_sigma          = 2.0
+
+[align_local]                # D22: constrained local search
+r_frac              = 0.10
+r_min_px            = 4
+r_max_px            = 14     # a-priori from Phase 1 (offsets <= ~16 px); window-edge hits are flagged, see D30
+shift_step_px       = 2
+theta_max_deg       = 30
+theta_step_deg      = 5
+offset_penalty      = 0.02   # selection regulariser for shift
+theta_penalty       = 0.01   # selection regulariser for rotation
+
+[structure]
+n_points            = 150
+sigma_px            = 1.5
+canny_low           = 20
+canny_high          = 60
+tau_frac            = 0.03   # edge-distance tolerance as a fraction of part diameter
+tau_min_px          = 2.5
+tau_max_px          = 6.0
+ori_tol_deg         = 25
+arc_min_frac        = 0.08   # a run must cover this fraction of contour points to count as an arc
+n_null              = 40
+null_min_valid      = 8
+null_r_min          = 0.9    # null displacement, in part diameters
+null_r_max          = 2.2
+z_floor             = 0.05
+gate_p              = 0.05   # match gate: empirical null p-value must be <= this (a convention, not tuned)
+circle_symmetry_amp = 0.03   # radial harmonic amplitude below this => treat as circular
+
+[surface]                    # M2 appearance cues (reference-free)
+grad_sigma_px       = 1.0
+core_margin_px      = 2      # core = part mask eroded by (local window radius + this): robust to residual misalignment
+core_max_frac       = 0.5    # ... but never more than this fraction of the part's half-thickness
+min_core_px         = 100
+min_annulus_px      = 300
+ann_gap_px          = 2      # annulus starts this far beyond (part + local window)
+bright_margin_L     = 15     # specular: L above annulus median by this ...
+spec_max_chroma     = 15     # ... and nearly neutral
+dark_margin_L       = 15     # dark: L below annulus median by this
+hist_bins           = 8
+
+[change]                     # M1 change cues (reference path, optional)
+roi_dilate_extra_px = 0      # ROI = part mask shifted by global offset, dilated by the local window radius + this
+ssim_win            = 7
+
+[synth]                      # synthetic edits for tuning (D15, D35). Source image: main intact photo ONLY.
+seed                = 20261207
+reps                = 3
+rotate_deg          = [15.0, 45.0]
+shift_px            = [3.0, 8.0]
+scribble_dense_cov  = [0.85, 0.97]
+scribble_mid_cov = [0.55, 0.85]
+scribble_partial_cov= [0.30, 0.55]
+stroke_px           = [7, 13]
+hole_radius_frac = [0.45, 1.0]   # of the part's half-extent
+
+[relative]
+min_siblings = 2     # a sibling median needs at least this many same-type parts (a priori; fewer = reference unavailable)
+
+[decide]                      # D43-D45: a-priori constants. Calibrated thresholds live in config/thresholds.toml
+gate_p = 0.05                 # M3 SUPPORT iff null p-value <= this (D31 convention)
+window_edge_frac = 0.9        # |shift| >= this x window radius = window-edge hit (D31)
+dE_inhom = 12.0               # annulus pixel "clearly a different colour" (Lab dE from annulus median), blurred sigma 2 px
+inhom_sigma_px = 2.0
+inhom_mult = 1.5              # T_inhom = inhom_mult x max over the intact tuning photo intact annuli
+inhom_floor = 0.10
+sat_level = 250               # all channels >= this = clipped
+sat_max_frac = 0.5            # SATURATED if more than this share of the core is clipped
+align_prom_mult = 0.5         # WEAK_ALIGNMENT if prominence < this x the intact tuning photo prominence (or boundary hit)
+q_pres_grid = [0.01, 0.02, 0.05, 0.10, 0.15, 0.20]
+fp_target = 0.05              # OP1: false-PRESENT target on reachable synthetic absent edits
+q_abs = 0.01                  # OP2
+hc_quantile = 0.95            # OP3
+theta_min_deg = 8.0           # OP4
+gain_quantile = 0.98          # OP4
+rot_range_deg = 60
+rot_step_deg = 2
+
+[pose]
+blur_sigma_px = 1.0

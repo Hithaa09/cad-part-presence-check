@@ -1,0 +1,405 @@
+set,case,image,alignment,path,id,name,type,expected,status,outcome,reasons,flags,rule,M3,K,R,p,S_ori,shift_over_r,hist_change,theta,gain,inhom,sat
+tuning_source,main,BG_00.png,translation,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,nan,nan,nan,nan,nan
+tuning_source,main,BG_00.png,translation,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.8973,nan,nan,nan,0.0596,0.0
+tuning_source,main,BG_00.png,translation,noref,7,large_washer_4,large_washer,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.42,0.9035,nan,nan,nan,0.1174,0.0
+tuning_source,main,BG_00.png,translation,noref,8,large_washer_3,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.3733,0.9959,nan,nan,nan,0.0619,0.0
+tuning_source,main,BG_00.png,translation,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.3194,nan,nan,nan,0.0296,0.0
+tuning_source,main,BG_00.png,translation,noref,10,large_washer_1,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0244,0.5533,0.9583,nan,nan,nan,0.1288,0.0
+tuning_source,main,BG_00.png,translation,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,"dL,log_grad_ratio",,0.4634,0.14,0.779,nan,nan,nan,0.5574,0.0
+tuning_source,main,BG_00.png,translation,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.4067,0.9583,nan,nan,nan,0.084,0.0023
+tuning_source,main,BG_00.png,translation,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.42,0.1429,nan,nan,nan,0.0499,0.0035
+tuning_source,main,BG_00.png,translation,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.4267,0.9583,nan,nan,nan,0.1037,0.0003
+tuning_source,main,BG_00.png,translation,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.3667,0.9583,nan,nan,nan,0.1157,0.0022
+tuning_source,main,BG_00.png,translation,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.6061,nan,nan,nan,0.0615,0.0013
+tuning_source,main,BG_00.png,translation,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,WINDOW_EDGE,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,nan,nan,nan,0.0265,0.0
+tuning_source,main,BG_00.png,translation,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,translation,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,,,0.122,0.32,0.1953,nan,nan,nan,0.2931,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0213,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage.png,translation,reference,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0213,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage.png,translation,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.8973,0.0,0.0,0.0,0.06,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,6,large_washer_5,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4933,0.8973,0.0,0.0,0.0,0.06,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,7,large_washer_4,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.42,0.833,0.0,0.0,0.0,0.1171,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,7,large_washer_4,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.42,0.833,0.0,0.0,0.0,0.1171,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,8,large_washer_3,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.38,0.9959,0.0,0.0,0.0,0.061,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,8,large_washer_3,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.38,0.9959,0.0,0.0,0.0,0.061,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.5,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,9,large_washer_2,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.5,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,10,large_washer_1,large_washer,absent,ABSENT,correct,NO_STRUCTURE_SURFACE_LIKE;log_grad_ratio,,rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.8566,-54.0,0.1151,0.0956,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,10,large_washer_1,large_washer,absent,ABSENT,correct,REPLACED_BY_SURFACE;log_grad_ratio,,ref rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.8566,-54.0,0.1151,0.0956,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,"dL,log_grad_ratio",,0.4634,0.1333,0.6541,0.0,0.0,0.0,0.5607,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,16,M8_nuts_3,m8_nuts,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,"dL,log_grad_ratio",,0.4634,0.1333,0.6541,0.0,0.0,0.0,0.5607,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.4,0.9583,0.0,0.0,0.0,0.084,0.0023
+held_out,main,BG_00_TestImage.png,translation,reference,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.4,0.9583,0.0,0.0,0.0,0.084,0.0023
+held_out,main,BG_00_TestImage.png,translation,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4533,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage.png,translation,reference,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4533,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage.png,translation,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent,ABSENT,correct,NO_STRUCTURE_SURFACE_LIKE;log_grad_ratio,,rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.9343,-60.0,0.1239,0.0226,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent,ABSENT,correct,REPLACED_BY_SURFACE;log_grad_ratio,,ref rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.9343,-60.0,0.1239,0.0226,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.3667,0.9583,0.0,0.0,0.0,0.1155,0.0022
+held_out,main,BG_00_TestImage.png,translation,reference,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,,,0.0244,0.3667,0.9583,0.0,0.0,0.0,0.1155,0.0022
+held_out,main,BG_00_TestImage.png,translation,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.6061,0.0,0.0,0.0,0.0621,0.0013
+held_out,main,BG_00_TestImage.png,translation,reference,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4867,0.6061,0.0,0.0,0.0,0.0621,0.0013
+held_out,main,BG_00_TestImage.png,translation,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,WINDOW_EDGE,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,0.0,0.0,0.0,0.0253,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,0.0,0.0,0.0,0.0253,0.0
+held_out,main,BG_00_TestImage.png,translation,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,translation,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;log_grad_ratio,,rule 4,SUPPORT,log_grad_ratio,,0.0488,0.3267,0.1953,0.0,0.0,0.0,0.3006,0.0
+held_out,main,BG_00_TestImage.png,translation,reference,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,log_grad_ratio,,0.0488,0.3267,0.1953,0.0,0.0,0.0,0.3006,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0189,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage2.png,translation,reference,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0189,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage2.png,translation,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.8973,0.0,0.0,0.0,0.06,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,6,large_washer_5,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4867,0.8973,0.0,0.0,0.0,0.06,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,7,large_washer_4,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.42,0.833,0.0,0.0,0.0,0.1171,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,7,large_washer_4,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.42,0.833,0.0,0.0,0.0,0.1171,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,8,large_washer_3,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.3733,0.9959,0.0,0.0,0.0,0.061,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,8,large_washer_3,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.3733,0.9959,0.0,0.0,0.0,0.061,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.5,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,9,large_washer_2,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.5,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,10,large_washer_1,large_washer,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.3467,1.0,0.1725,-54.0,0.4259,0.1422,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,10,large_washer_1,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE;ORIENTATION_CHANGED,ref rule 2,SUPPORT,,,0.0244,0.3467,1.0,0.1725,-54.0,0.4259,0.1422,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,"dL,log_grad_ratio",,0.3659,0.1467,0.9355,0.0,0.0,0.0,0.5607,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,16,M8_nuts_3,m8_nuts,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,"dL,log_grad_ratio",,0.3659,0.1467,0.9355,0.0,0.0,0.0,0.5607,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.3933,0.9583,0.0,0.0,0.0,0.084,0.0023
+held_out,main,BG_00_TestImage2.png,translation,reference,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.3933,0.9583,0.0,0.0,0.0,0.084,0.0023
+held_out,main,BG_00_TestImage2.png,translation,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4467,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage2.png,translation,reference,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4467,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage2.png,translation,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist,WINDOW_EDGE,rule 4,SUPPORT,hist_dist,,0.0244,0.48,0.9035,0.1368,-60.0,0.3943,0.0956,0.0016
+held_out,main,BG_00_TestImage2.png,translation,reference,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE;ORIENTATION_CHANGED,ref rule 2,SUPPORT,hist_dist,,0.0244,0.48,0.9035,0.1368,-60.0,0.3943,0.0956,0.0016
+held_out,main,BG_00_TestImage2.png,translation,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.3667,0.9583,0.0,0.0,0.0,0.1155,0.0022
+held_out,main,BG_00_TestImage2.png,translation,reference,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,,,0.0244,0.3667,0.9583,0.0,0.0,0.0,0.1155,0.0022
+held_out,main,BG_00_TestImage2.png,translation,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.6061,0.0,0.0,0.0,0.0621,0.0013
+held_out,main,BG_00_TestImage2.png,translation,reference,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4867,0.6061,0.0,0.0,0.0,0.0621,0.0013
+held_out,main,BG_00_TestImage2.png,translation,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,WINDOW_EDGE,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,0.0,0.0,0.0,0.0253,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,0.0,0.0,0.0,0.0253,0.0
+held_out,main,BG_00_TestImage2.png,translation,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,translation,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;log_grad_ratio,,rule 4,SUPPORT,log_grad_ratio,,0.0488,0.3333,0.1953,0.0,0.0,0.0,0.3006,0.0
+held_out,main,BG_00_TestImage2.png,translation,reference,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,log_grad_ratio,,0.0488,0.3333,0.1953,0.0,0.0,0.0,0.3006,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0008,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage3.png,translation,reference,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0008,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage3.png,translation,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.8973,0.0,0.0,0.0,0.0596,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,6,large_washer_5,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4933,0.8973,0.0,0.0,0.0,0.0596,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,7,large_washer_4,large_washer,ambiguous,PRESENT,ambiguous_not_scored,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.44,0.4518,0.2016,0.0,0.0,0.1174,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,7,large_washer_4,large_washer,ambiguous,PRESENT,ambiguous_not_scored,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.44,0.4518,0.2016,0.0,0.0,0.1174,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,8,large_washer_3,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.3733,0.9959,0.0,0.0,0.0,0.0619,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,8,large_washer_3,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.3733,0.9959,0.0,0.0,0.0,0.0619,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.3194,0.0,0.0,0.0,0.0296,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,9,large_washer_2,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4867,0.3194,0.0,0.0,0.0,0.0296,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,10,large_washer_1,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0244,0.5533,0.9583,0.0,0.0,0.0,0.1288,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,10,large_washer_1,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dL,,0.0244,0.5533,0.9583,0.0,0.0,0.0,0.1288,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,"dL,log_grad_ratio",,0.4634,0.14,0.779,0.0,0.0,0.0,0.5574,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,16,M8_nuts_3,m8_nuts,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,"dL,log_grad_ratio",,0.4634,0.14,0.779,0.0,0.0,0.0,0.5574,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.4067,0.9583,0.0,0.0,0.0,0.084,0.0023
+held_out,main,BG_00_TestImage3.png,translation,reference,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.4067,0.9583,0.0,0.0,0.0,0.084,0.0023
+held_out,main,BG_00_TestImage3.png,translation,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.42,0.1429,0.0,0.0,0.0,0.0499,0.0035
+held_out,main,BG_00_TestImage3.png,translation,reference,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.42,0.1429,0.0,0.0,0.0,0.0499,0.0035
+held_out,main,BG_00_TestImage3.png,translation,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.4267,0.9583,0.0,0.0,0.0,0.1037,0.0003
+held_out,main,BG_00_TestImage3.png,translation,reference,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,,,0.0244,0.4267,0.9583,0.0,0.0,0.0,0.1037,0.0003
+held_out,main,BG_00_TestImage3.png,translation,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent_or_uncertain,UNCERTAIN,uncertain_accepted,M3_SUPPORT_CONTRADICTED_BY;dL;dChroma,,rule 4,SUPPORT,"dL,dChroma",,0.0244,0.4467,0.6389,0.5185,-20.0,0.0128,0.1157,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent_or_uncertain,UNCERTAIN,uncertain_accepted,M1_CHANGED_M3_SUPPORT;dL;dChroma,,ref rule 4,SUPPORT,"dL,dChroma",,0.0244,0.4467,0.6389,0.5185,-20.0,0.0128,0.1157,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.6061,0.0,0.0,0.0,0.0615,0.0013
+held_out,main,BG_00_TestImage3.png,translation,reference,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4933,0.6061,0.0,0.0,0.0,0.0615,0.0013
+held_out,main,BG_00_TestImage3.png,translation,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,WINDOW_EDGE,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,0.0,0.0,0.0,0.0265,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,"hist_dist,dChroma",,0.0244,0.54,0.91,0.0,0.0,0.0,0.0265,0.0
+held_out,main,BG_00_TestImage3.png,translation,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,translation,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,,,0.122,0.32,0.1953,0.0,0.0,0.0,0.2931,0.0
+held_out,main,BG_00_TestImage3.png,translation,reference,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,,,0.122,0.32,0.1953,0.0,0.0,0.0,0.2931,0.0
+tuning_source,main,BG_00.png,scaled,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,nan,nan,nan,nan,nan
+tuning_source,main,BG_00.png,scaled,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.6991,nan,nan,nan,0.0648,0.0
+tuning_source,main,BG_00.png,scaled,noref,7,large_washer_4,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4133,0.7143,nan,nan,nan,0.1212,0.0
+tuning_source,main,BG_00.png,scaled,noref,8,large_washer_3,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.3933,0.8554,nan,nan,nan,0.0647,0.0
+tuning_source,main,BG_00.png,scaled,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.48,0.1429,nan,nan,nan,0.0304,0.0
+tuning_source,main,BG_00.png,scaled,noref,10,large_washer_1,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0244,0.58,0.9583,nan,nan,nan,0.1346,0.0
+tuning_source,main,BG_00.png,scaled,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL;log_grad_ratio,WINDOW_EDGE,rule 4,SUPPORT,"dL,log_grad_ratio",,0.0244,0.24,0.988,nan,nan,nan,0.5398,0.0
+tuning_source,main,BG_00.png,scaled,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4067,0.7693,nan,nan,nan,0.0887,0.0023
+tuning_source,main,BG_00.png,scaled,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4333,0.202,nan,nan,nan,0.0511,0.0035
+tuning_source,main,BG_00.png,scaled,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4267,0.5151,nan,nan,nan,0.1068,0.0003
+tuning_source,main,BG_00.png,scaled,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.38,0.9147,nan,nan,nan,0.1212,0.0022
+tuning_source,main,BG_00.png,scaled,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.6061,nan,nan,nan,0.0658,0.0013
+tuning_source,main,BG_00.png,scaled,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.6937,nan,nan,nan,0.0441,0.0
+tuning_source,main,BG_00.png,scaled,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+tuning_source,main,BG_00.png,scaled,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.3267,0.6762,nan,nan,nan,0.2886,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0213,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage.png,scaled,reference,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0213,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage.png,scaled,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4733,0.7655,0.0,0.0,0.0,0.0628,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,6,large_washer_5,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4733,0.7655,0.0,0.0,0.0,0.0628,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,7,large_washer_4,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4133,0.7143,0.0,0.0,0.0,0.1186,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,7,large_washer_4,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4133,0.7143,0.0,0.0,0.0,0.1186,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,8,large_washer_3,large_washer,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.3867,0.9959,0.0,0.0,0.0,0.062,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,8,large_washer_3,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,,,0.0244,0.3867,0.9959,0.0,0.0,0.0,0.062,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,9,large_washer_2,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4933,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,10,large_washer_1,large_washer,absent,ABSENT,correct,NO_STRUCTURE_SURFACE_LIKE;log_grad_ratio,,rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.8601,-52.0,0.0908,0.098,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,10,large_washer_1,large_washer,absent,ABSENT,correct,REPLACED_BY_SURFACE;log_grad_ratio,,ref rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.8601,-52.0,0.0908,0.098,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,"dL,log_grad_ratio",,0.0976,0.1533,0.9899,0.0,0.0,0.0,0.5503,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,16,M8_nuts_3,m8_nuts,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,"dL,log_grad_ratio",,0.0976,0.1533,0.9899,0.0,0.0,0.0,0.5503,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.4133,0.9035,0.0,0.0,0.0,0.0857,0.0023
+held_out,main,BG_00_TestImage.png,scaled,reference,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.4133,0.9035,0.0,0.0,0.0,0.0857,0.0023
+held_out,main,BG_00_TestImage.png,scaled,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4333,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage.png,scaled,reference,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4333,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage.png,scaled,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent,ABSENT,correct,NO_STRUCTURE_SURFACE_LIKE;log_grad_ratio,,rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.9349,-60.0,0.1343,0.024,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent,ABSENT,correct,REPLACED_BY_SURFACE;log_grad_ratio,,ref rule 6,NONE,"dL,log_grad_ratio",log_grad_ratio,1.0,0.0,0.0,0.9349,-60.0,0.1343,0.024,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.3733,0.833,0.0,0.0,0.0,0.1175,0.0022
+held_out,main,BG_00_TestImage.png,scaled,reference,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.3733,0.833,0.0,0.0,0.0,0.1175,0.0022
+held_out,main,BG_00_TestImage.png,scaled,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.46,0.6061,0.0,0.0,0.0,0.0645,0.0013
+held_out,main,BG_00_TestImage.png,scaled,reference,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.46,0.6061,0.0,0.0,0.0,0.0645,0.0013
+held_out,main,BG_00_TestImage.png,scaled,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.0645,0.0,0.0,0.0,0.0334,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.0645,0.0,0.0,0.0,0.0334,0.0
+held_out,main,BG_00_TestImage.png,scaled,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage.png,scaled,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,,,0.0732,0.3267,0.9251,0.0,0.0,0.0,0.289,0.0
+held_out,main,BG_00_TestImage.png,scaled,reference,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,,,0.0732,0.3267,0.9251,0.0,0.0,0.0,0.289,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.019,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage2.png,scaled,reference,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.019,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage2.png,scaled,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4733,0.7655,0.0,0.0,0.0,0.0628,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,6,large_washer_5,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4733,0.7655,0.0,0.0,0.0,0.0628,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,7,large_washer_4,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.42,0.7143,0.0,0.0,0.0,0.1186,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,7,large_washer_4,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.42,0.7143,0.0,0.0,0.0,0.1186,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,8,large_washer_3,large_washer,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.38,0.9959,0.0,0.0,0.0,0.0613,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,8,large_washer_3,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,,,0.0244,0.38,0.9959,0.0,0.0,0.0,0.0613,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4933,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,9,large_washer_2,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4933,0.202,0.0,0.0,0.0,0.0292,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,10,large_washer_1,large_washer,present,UNCERTAIN,uncertain,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.36,0.9035,0.1639,-54.0,0.4378,0.1439,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,10,large_washer_1,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE;ORIENTATION_CHANGED,ref rule 2,SUPPORT,,,0.0244,0.36,0.9035,0.1639,-54.0,0.4378,0.1439,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,"dL,log_grad_ratio",,0.5122,0.14,0.9899,0.0,0.0,0.0,0.5503,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,16,M8_nuts_3,m8_nuts,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,"dL,log_grad_ratio",,0.5122,0.14,0.9899,0.0,0.0,0.0,0.5503,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dark_frac,WINDOW_EDGE,rule 4,SUPPORT,dark_frac,,0.0244,0.4067,0.9035,0.0,0.0,0.0,0.0857,0.0023
+held_out,main,BG_00_TestImage2.png,scaled,reference,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dark_frac,,0.0244,0.4067,0.9035,0.0,0.0,0.0,0.0857,0.0023
+held_out,main,BG_00_TestImage2.png,scaled,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4533,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage2.png,scaled,reference,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4533,0.1429,0.0,0.0,0.0,0.0495,0.0035
+held_out,main,BG_00_TestImage2.png,scaled,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist,,rule 4,SUPPORT,hist_dist,,0.0244,0.4667,0.869,0.1295,-60.0,0.3855,0.0951,0.0016
+held_out,main,BG_00_TestImage2.png,scaled,reference,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,ORIENTATION_CHANGED,ref rule 2,SUPPORT,hist_dist,,0.0244,0.4667,0.869,0.1295,-60.0,0.3855,0.0951,0.0016
+held_out,main,BG_00_TestImage2.png,scaled,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.36,0.833,0.0,0.0,0.0,0.1175,0.0022
+held_out,main,BG_00_TestImage2.png,scaled,reference,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.36,0.833,0.0,0.0,0.0,0.1175,0.0022
+held_out,main,BG_00_TestImage2.png,scaled,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.48,0.6061,0.0,0.0,0.0,0.0645,0.0013
+held_out,main,BG_00_TestImage2.png,scaled,reference,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.48,0.6061,0.0,0.0,0.0,0.0645,0.0013
+held_out,main,BG_00_TestImage2.png,scaled,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.0645,0.0,0.0,0.0,0.0334,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.0645,0.0,0.0,0.0,0.0334,0.0
+held_out,main,BG_00_TestImage2.png,scaled,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage2.png,scaled,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,,,0.0976,0.3267,0.9251,0.0,0.0,0.0,0.289,0.0
+held_out,main,BG_00_TestImage2.png,scaled,reference,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,NONE,,,0.0976,0.3267,0.9251,0.0,0.0,0.0,0.289,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,1,side_cover,side_cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0008,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage3.png,scaled,reference,2,box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,0.0008,0.0,0.0,nan,nan
+held_out,main,BG_00_TestImage3.png,scaled,noref,3,slanted_plate,slanted_plate,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,4,small_washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,5,small_washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,6,large_washer_5,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.6991,0.0,0.0,0.0,0.0648,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,6,large_washer_5,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4867,0.6991,0.0,0.0,0.0,0.0648,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,7,large_washer_4,large_washer,ambiguous,UNCERTAIN,ambiguous_not_scored,WINDOW_EDGE,WINDOW_EDGE,rule 3,SUPPORT,,,0.0244,0.48,0.9583,0.193,0.0,0.0,0.1212,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,7,large_washer_4,large_washer,ambiguous,PRESENT,ambiguous_not_scored,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,,,0.0244,0.48,0.9583,0.193,0.0,0.0,0.1212,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,8,large_washer_3,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.3933,0.8554,0.0,0.0,0.0,0.0647,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,8,large_washer_3,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.3933,0.8554,0.0,0.0,0.0,0.0647,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,9,large_washer_2,large_washer,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.48,0.1429,0.0,0.0,0.0,0.0304,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,9,large_washer_2,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.48,0.1429,0.0,0.0,0.0,0.0304,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,10,large_washer_1,large_washer,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0244,0.58,0.9583,0.0,0.0,0.0,0.1346,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,10,large_washer_1,large_washer,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,dL,,0.0244,0.58,0.9583,0.0,0.0,0.0,0.1346,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,11,M10_nuts_5,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,12,M10_nuts_4,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,13,M10_nuts_3,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,14,M10_nuts_2,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,15,M10_nuts_1,m10_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,16,M8_nuts_3,m8_nuts,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL;log_grad_ratio,WINDOW_EDGE,rule 4,SUPPORT,"dL,log_grad_ratio",,0.0244,0.24,0.988,0.0,0.0,0.0,0.5398,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,16,M8_nuts_3,m8_nuts,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,WINDOW_EDGE,ref rule 2,SUPPORT,"dL,log_grad_ratio",,0.0244,0.24,0.988,0.0,0.0,0.0,0.5398,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,17,M8_nuts_6,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,18,M8_nuts_5,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,19,M8_nuts_4,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,20,M8_nuts_1,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,21,M8_nuts_2,m8_nuts,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4067,0.7693,0.0,0.0,0.0,0.0887,0.0023
+held_out,main,BG_00_TestImage3.png,scaled,reference,22,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4067,0.7693,0.0,0.0,0.0,0.0887,0.0023
+held_out,main,BG_00_TestImage3.png,scaled,noref,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4333,0.202,0.0,0.0,0.0,0.0511,0.0035
+held_out,main,BG_00_TestImage3.png,scaled,reference,23,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4333,0.202,0.0,0.0,0.0,0.0511,0.0035
+held_out,main,BG_00_TestImage3.png,scaled,noref,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4267,0.5151,0.0,0.0,0.0,0.1068,0.0003
+held_out,main,BG_00_TestImage3.png,scaled,reference,24,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4267,0.5151,0.0,0.0,0.0,0.1068,0.0003
+held_out,main,BG_00_TestImage3.png,scaled,noref,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent_or_uncertain,UNCERTAIN,uncertain_accepted,M3_SUPPORT_CONTRADICTED_BY;dL;dChroma,,rule 4,SUPPORT,"dL,dChroma",,0.0244,0.44,0.7143,0.5261,-18.0,0.0262,0.1212,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,25,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,absent_or_uncertain,UNCERTAIN,uncertain_accepted,M1_CHANGED_M3_SUPPORT;dL;dChroma,,ref rule 4,SUPPORT,"dL,dChroma",,0.0244,0.44,0.7143,0.5261,-18.0,0.0262,0.1212,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.4867,0.6061,0.0,0.0,0.0,0.0658,0.0013
+held_out,main,BG_00_TestImage3.png,scaled,reference,26,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.4867,0.6061,0.0,0.0,0.0,0.0658,0.0013
+held_out,main,BG_00_TestImage3.png,scaled,noref,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist;dChroma,,rule 4,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.6937,0.0,0.0,0.0,0.0441,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,27,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,"hist_dist,dChroma",,0.0244,0.5133,0.6937,0.0,0.0,0.0,0.0441,0.0
+held_out,main,BG_00_TestImage3.png,scaled,noref,28,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,29,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,30,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,31,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,main,BG_00_TestImage3.png,scaled,noref,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,STRUCTURE_SUPPORTED_NO_CONTRADICTION,,rule 2,SUPPORT,,,0.0244,0.3267,0.5574,0.0,0.0,0.0,0.2886,0.0
+held_out,main,BG_00_TestImage3.png,scaled,reference,32,hex nut style 1 gradeab_,hex nut style 1 gradeab_iso-7_brep_1.,present,PRESENT,correct,UNCHANGED_VS_REFERENCE,,ref rule 2,SUPPORT,,,0.0244,0.3267,0.5574,0.0,0.0,0.0,0.2886,0.0
+held_out,testcase2,BG_00.png,translation,noref,1,Side cover 2,side cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,2,Side cover-1,side cover,present,UNCERTAIN,uncertain,NULL_UNAVAILABLE,,rule 1: gates NULL_UNAVAILABLE,,,,nan,0.5894,0.3194,nan,nan,nan,0.0925,0.0
+held_out,testcase2,BG_00.png,translation,noref,3,Large_washer-2,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,4,Large_washer-3,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,5,Large_washer-4,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,6,Large_washer-5,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,7,Large_washer-1,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,8,Small_Washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,9,Small_Washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,10,Nuts_M10_5,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,11,Nuts_M10_4,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,12,Nuts_M10_3,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,13,Nuts_M10_2,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,14,Nuts_M10_1,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,15,Bolts_M10_5,bolts_m10,present,UNCERTAIN,uncertain,ANOMALOUS_APPEARANCE;dChroma,,rule 5,NONE,dChroma,,0.1707,0.2667,0.9412,nan,nan,nan,0.3446,0.0
+held_out,testcase2,BG_00.png,translation,noref,16,Bolts_M10_4,bolts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,17,Bolts_M10_3,bolts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,18,Bolts_M10_2,bolts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,19,Bolts_M10_1,bolts_m10,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist,,rule 4,SUPPORT,hist_dist,,0.0244,0.6067,0.4116,nan,nan,nan,0.1101,0.0
+held_out,testcase2,BG_00.png,translation,noref,20,Nuts_M8_6,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,21,Nuts_M8_5,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,22,Nuts_M8_4,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,23,Nuts_M8_3,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,24,Nuts_M8_2,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,25,Nuts_M8_1,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,26,Bolts_M8_6,bolts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,27,Bolts_M8_5,bolts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,translation,noref,28,Bolts_M8_4,bolts_m8,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dChroma,,rule 4,SUPPORT,dChroma,,0.0244,0.6067,0.6538,nan,nan,nan,0.1021,0.0004
+held_out,testcase2,BG_00.png,translation,noref,29,Bolts_M8_3,bolts_m8,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0244,0.6867,0.9443,nan,nan,nan,0.0361,0.0
+held_out,testcase2,BG_00.png,translation,noref,30,Bolts_M8_2,bolts_m8,absent,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,,rule 4,SUPPORT,dL,,0.0244,0.3,0.7362,nan,nan,nan,0.0184,0.0
+held_out,testcase2,BG_00.png,translation,noref,31,Bolts_M8_1,bolts_m8,absent,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,dL,,0.0976,0.16,0.9888,nan,nan,nan,0.0082,0.0
+held_out,testcase2,BG_00.png,translation,noref,32,Box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,nan,nan,nan,nan,nan
+held_out,testcase2,BG_00.png,scaled,noref,1,Side cover 2,side cover,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,2,Side cover-1,side cover,present,UNCERTAIN,uncertain,NULL_UNAVAILABLE,,rule 1: gates NULL_UNAVAILABLE,,,,nan,0.5828,0.3194,nan,nan,nan,0.0917,0.0
+held_out,testcase2,BG_00.png,scaled,noref,3,Large_washer-2,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,4,Large_washer-3,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,5,Large_washer-4,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,6,Large_washer-5,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,7,Large_washer-1,large_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,8,Small_Washer_2,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,9,Small_Washer_1,small_washer,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,10,Nuts_M10_5,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,11,Nuts_M10_4,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,12,Nuts_M10_3,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,13,Nuts_M10_2,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,14,Nuts_M10_1,nuts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,15,Bolts_M10_5,bolts_m10,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;hist_dist,WINDOW_EDGE,rule 4,SUPPORT,hist_dist,,0.0244,0.54,0.9578,nan,nan,nan,0.138,0.0
+held_out,testcase2,BG_00.png,scaled,noref,16,Bolts_M10_4,bolts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,17,Bolts_M10_3,bolts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,18,Bolts_M10_2,bolts_m10,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,19,Bolts_M10_1,bolts_m10,present,UNCERTAIN,uncertain,NO_STRUCTURE_APPEARANCE_INCONCLUSIVE,,rule 7,NONE,,,0.1707,0.2333,0.8583,nan,nan,nan,0.0416,0.0
+held_out,testcase2,BG_00.png,scaled,noref,20,Nuts_M8_6,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,21,Nuts_M8_5,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,22,Nuts_M8_4,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,23,Nuts_M8_3,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,24,Nuts_M8_2,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,25,Nuts_M8_1,nuts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,26,Bolts_M8_6,bolts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,27,Bolts_M8_5,bolts_m8,present,NOT VISIBLE IN THIS VIEW,not_visible,NO_SOLID_MASK_REGION,,rule 0,,,,,,nan,,,,,
+held_out,testcase2,BG_00.png,scaled,noref,28,Bolts_M8_4,bolts_m8,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dChroma,WINDOW_EDGE,rule 4,SUPPORT,dChroma,,0.0244,0.6133,0.9681,nan,nan,nan,0.0793,0.0004
+held_out,testcase2,BG_00.png,scaled,noref,29,Bolts_M8_3,bolts_m8,present,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0244,0.64,0.9766,nan,nan,nan,0.0362,0.0
+held_out,testcase2,BG_00.png,scaled,noref,30,Bolts_M8_2,bolts_m8,absent,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,,rule 4,SUPPORT,dL,,0.0244,0.3333,0.7977,nan,nan,nan,0.0171,0.0
+held_out,testcase2,BG_00.png,scaled,noref,31,Bolts_M8_1,bolts_m8,absent,UNCERTAIN,uncertain,M3_SUPPORT_CONTRADICTED_BY;dL,WINDOW_EDGE,rule 4,SUPPORT,dL,,0.0488,0.18,0.9888,nan,nan,nan,0.0081,0.0
+held_out,testcase2,BG_00.png,scaled,noref,32,Box,box,present,UNCERTAIN,uncertain,NO_SURFACE_REFERENCE,,rule 1: gates NO_SURFACE_REFERENCE,,,,nan,nan,nan,nan,nan,nan,nan,nan

@@ -1,0 +1,203 @@
+case,image,path,id,expected,translation,scaled,same
+main,BG_00.png,noref,1,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00.png,noref,3,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,4,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,5,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,6,present,PRESENT,PRESENT,True
+main,BG_00.png,noref,7,present,UNCERTAIN,PRESENT,False
+main,BG_00.png,noref,8,present,UNCERTAIN,PRESENT,False
+main,BG_00.png,noref,9,present,PRESENT,PRESENT,True
+main,BG_00.png,noref,10,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00.png,noref,11,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,12,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,13,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,14,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,15,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,16,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00.png,noref,17,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,18,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,19,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,20,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,21,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,22,present,UNCERTAIN,PRESENT,False
+main,BG_00.png,noref,23,present,PRESENT,PRESENT,True
+main,BG_00.png,noref,24,present,UNCERTAIN,PRESENT,False
+main,BG_00.png,noref,25,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00.png,noref,26,present,PRESENT,PRESENT,True
+main,BG_00.png,noref,27,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00.png,noref,28,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,29,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,30,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,31,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00.png,noref,32,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage.png,noref,1,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,reference,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,noref,3,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,4,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,5,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,6,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,reference,6,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,7,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,reference,7,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,8,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,reference,8,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,9,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,reference,9,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,10,absent,ABSENT,ABSENT,True
+main,BG_00_TestImage.png,reference,10,absent,ABSENT,ABSENT,True
+main,BG_00_TestImage.png,noref,11,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,12,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,13,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,14,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,15,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,16,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,reference,16,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,17,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,18,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,19,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,20,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,21,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,22,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,reference,22,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,23,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,reference,23,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,24,absent,ABSENT,ABSENT,True
+main,BG_00_TestImage.png,reference,24,absent,ABSENT,ABSENT,True
+main,BG_00_TestImage.png,noref,25,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage.png,reference,25,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,26,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,reference,26,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,27,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,reference,27,present,PRESENT,PRESENT,True
+main,BG_00_TestImage.png,noref,28,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,29,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,30,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,31,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage.png,noref,32,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage.png,reference,32,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,1,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,noref,3,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,4,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,5,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,6,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,reference,6,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,7,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,reference,7,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,8,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,8,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,9,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,reference,9,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,10,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,10,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,11,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,12,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,13,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,14,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,15,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,16,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,16,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,17,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,18,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,19,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,20,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,21,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,22,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,22,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,23,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,reference,23,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,24,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,24,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,25,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage2.png,reference,25,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,26,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,reference,26,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,27,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,27,present,PRESENT,PRESENT,True
+main,BG_00_TestImage2.png,noref,28,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,29,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,30,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,31,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage2.png,noref,32,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage2.png,reference,32,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,1,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,reference,2,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,noref,3,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,4,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,5,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,6,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,reference,6,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,7,ambiguous,PRESENT,UNCERTAIN,False
+main,BG_00_TestImage3.png,reference,7,ambiguous,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,8,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage3.png,reference,8,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,9,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,reference,9,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,10,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,reference,10,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,11,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,12,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,13,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,14,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,15,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,16,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,reference,16,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,17,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,18,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,19,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,20,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,21,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,22,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage3.png,reference,22,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,23,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,reference,23,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,24,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage3.png,reference,24,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,25,absent_or_uncertain,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,reference,25,absent_or_uncertain,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,noref,26,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,reference,26,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,27,present,UNCERTAIN,UNCERTAIN,True
+main,BG_00_TestImage3.png,reference,27,present,PRESENT,PRESENT,True
+main,BG_00_TestImage3.png,noref,28,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,29,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,30,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,31,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+main,BG_00_TestImage3.png,noref,32,present,UNCERTAIN,PRESENT,False
+main,BG_00_TestImage3.png,reference,32,present,PRESENT,PRESENT,True
+testcase2,BG_00.png,noref,1,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,2,present,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,3,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,4,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,5,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,6,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,7,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,8,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,9,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,10,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,11,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,12,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,13,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,14,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,15,present,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,16,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,17,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,18,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,19,present,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,20,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,21,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,22,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,23,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,24,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,25,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,26,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,27,present,NOT VISIBLE IN THIS VIEW,NOT VISIBLE IN THIS VIEW,True
+testcase2,BG_00.png,noref,28,present,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,29,present,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,30,absent,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,31,absent,UNCERTAIN,UNCERTAIN,True
+testcase2,BG_00.png,noref,32,present,UNCERTAIN,UNCERTAIN,True

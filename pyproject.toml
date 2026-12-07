@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cadcheck"
+version = "0.1.0"
+description = "CAD-vs-real part presence checks (classical computer vision)"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pillow", "opencv-python-headless", "scikit-image", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
